@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蔡秉諺咖啡餐酒館｜餐點</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- ============ Sidebar ============ -->
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <a class="side-brand" href="index.html">
+        <span class="side-mark">CBY</span>
+        <span class="side-name">蔡秉諺咖啡餐酒館</span>
+      </a>
+
+      <input type="checkbox" id="side-check" hidden>
+      <label for="side-check" class="side-toggle">☰ 選單</label>
+    </div>
+
+    <ul class="side-menu">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="about.html">關於我們</a></li>
+      <li><a href="coffee.html">咖啡</a></li>
+      <li><a href="food.html" class="active">餐點</a></li>
+      <li><a href="bar.html">餐酒 / 調酒</a></li>
+      <li><a href="event.html">活動</a></li>
+      <li><a href="gallery.html">環境</a></li>
+      <li><a href="reservation.html">線上訂位</a></li>
+      <li><a href="news.html">最新消息</a></li>
+      <li><a href="contact.html">聯絡我們</a></li>
+    </ul>
+
+    <div class="side-footer">
+      <div class="side-info">
+        <div class="side-info-k">營業時間</div>
+        <div class="side-info-v">10:00–00:00（週一公休）</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ Main ============ -->
+  <main class="main">
+
+    <!-- 頁面 Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-kicker">FOOD</div>
+          <h1 class="hero-title">餐點</h1>
+          <p class="hero-sub">
+            不追求複雜，只想剛剛好。<br>
+            每一道料理，都是為了搭配咖啡與酒而存在。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="reservation.html">先訂位</a>
+            <a class="btn btn-outline" href="contact.html">詢問餐點</a>
+          </div>
+
+          <div class="hero-mini">
+            <div class="mini-item">
+              <div class="mini-k">供應時段</div>
+              <div class="mini-v">全時段供應</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">搭配建議</div>
+              <div class="mini-v">咖啡 / 調酒</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/food.jpg" alt="餐點照片">
+        </div>
+      </div>
+    </section>
+
+    <!-- 輕食 / 早午餐 -->
+    <section class="section">
+      <div class="split">
+        <div class="split-text">
+          <h2>輕食・Brunch</h2>
+          <p>
+            適合白天搭配咖啡，也適合當作晚上的小小主食。<br>
+            份量不多不少，讓你可以慢慢吃、慢慢聊。
+          </p>
+
+          <div class="strip">
+            <div class="strip-item"><span class="dot"></span><span>吐司 / 可頌 / 開放式三明治</span></div>
+            <div class="strip-item"><span class="dot"></span><span>沙拉與季節配菜</span></div>
+            <div class="strip-item"><span class="dot"></span><span>適合搭拿鐵與美式</span></div>
+          </div>
+        </div>
+
+        <div class="split-image">
+          <img src="images/cosong.jpg" alt="早午餐與咖啡">
+        </div>
+      </div>
+    </section>
+
+    <!-- 小食 -->
+    <section class="section section-dark">
+      <div class="section-head">
+        <h2>小食（Small Plates）</h2>
+        <p>夜晚的主角，最適合配一杯酒。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <img src="images/sait.jpg" alt="鹹食">
+          <div class="card-body">
+            <h3>鹹食拼盤</h3>
+            <p>起司、肉品與配菜，適合多人分享。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/foodie.jpg" alt="炸物">
+          <div class="card-body">
+            <h3>炸物小點</h3>
+            <p>外酥內嫩，搭配啤酒或高球最剛好。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/soup.jpg" alt="熱食">
+          <div class="card-body">
+            <h3>熱食料理</h3>
+            <p>暖胃也暖心，適合夜深時慢慢吃。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 點餐建議 -->
+    <section class="section">
+      <div class="section-head">
+        <h2>點餐建議</h2>
+        <p>不知道怎麼點？照這樣配就好。</p>
+      </div>
+
+      <div class="menu-box">
+        <div class="menu-row">
+          <div class="menu-item">
+            <div class="menu-title">白天來</div>
+            <div class="menu-desc">Brunch ＋ 拿鐵 / 美式</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-title">傍晚來</div>
+            <div class="menu-desc">輕食 ＋ 手沖咖啡</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-title">晚上來</div>
+            <div class="menu-desc">小食拼盤 ＋ 調酒</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© 蔡秉諺咖啡餐酒館</div>
+      <div>營業時間：10:00–00:00（週一公休）</div>
+    </footer>
+
+  </main>
+</div>
+
+<!-- 只給 food.html 用的小補丁（不影響其他頁） -->
+<style>
+  .menu-box{
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.03);
+    border-radius: 22px;
+    padding: 18px;
+  }
+  .menu-row{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .menu-item{
+    border: 1px solid rgba(255,255,255,0.10);
+    background: rgba(0,0,0,0.18);
+    border-radius: 18px;
+    padding: 14px;
+  }
+  .menu-title{
+    font-weight: 900;
+    margin-bottom: 6px;
+  }
+  .menu-desc{
+    color: rgba(255,255,255,0.70);
+    font-size: 0.95rem;
+  }
+  @media (max-width: 980px){
+    .menu-row{ grid-template-columns: 1fr; }
+  }
+</style>
+
+</body>
+</html>

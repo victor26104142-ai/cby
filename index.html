@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蔡秉諺咖啡餐酒館 | 首頁</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- ============ Sidebar ============ -->
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <a class="side-brand" href="index.html" aria-label="回到首頁">
+        <span class="side-mark">CBY</span>
+        <span class="side-name">蔡秉諺咖啡餐酒館</span>
+      </a>
+
+      <!-- 手機用：側欄收合開關 -->
+      <input type="checkbox" id="side-check" hidden>
+      <label for="side-check" class="side-toggle">☰ 選單</label>
+    </div>
+
+    <!-- ✅ 用 ul/li 但已在 CSS 關掉黑點 -->
+    <ul class="side-menu">
+      <li><a href="index.html" class="active">首頁</a></li>
+      <li><a href="about.html">關於我們</a></li>
+      <li><a href="coffee.html">咖啡</a></li>
+      <li><a href="food.html">餐點</a></li>
+      <li><a href="bar.html">餐酒 / 調酒</a></li>
+      <li><a href="event.html">活動</a></li>
+      <li><a href="gallery.html">環境</a></li>
+      <li><a href="reservation.html">線上訂位</a></li>
+      <li><a href="news.html">最新消息</a></li>
+      <li><a href="contact.html">聯絡我們</a></li>
+    </ul>
+
+    <div class="side-footer">
+      <div class="side-info">
+        <div class="side-info-k">營業時間</div>
+        <div class="side-info-v">10:00–00:00（週一公休）</div>
+      </div>
+
+      <div class="side-social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ Main ============ -->
+  <main class="main">
+
+    <!-- Hero：左文字＋右圖片 -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-kicker">DAY COFFEE · NIGHT WINE</div>
+
+          <h1 class="hero-title">
+            一間白天是咖啡館、夜晚是餐酒館的<br>
+            蔡秉諺小宇宙。
+          </h1>
+
+          <p class="hero-sub">
+            在蔡秉諺咖啡餐酒館，每一杯咖啡都有自己的溫度，<br>
+            每一杯酒都有屬於夜晚的理由。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="reservation.html">立即訂位</a>
+            <a class="btn btn-outline" href="coffee.html">看看咖啡菜單</a>
+          </div>
+
+          <div class="hero-mini">
+            <div class="mini-item">
+              <div class="mini-k">推薦</div>
+              <div class="mini-v">約會 / 聚會 / 獨處</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">特色</div>
+              <div class="mini-v">手沖單品 · 小食 · 調酒</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/hero-right.jpg" alt="咖啡與調酒氛圍照">
+        </div>
+      </div>
+    </section>
+
+    <!-- 介紹：左右切版 -->
+    <section class="section">
+      <div class="split">
+        <div class="split-text">
+          <h2>一個可以待上一整天的地方</h2>
+          <p>
+            白天，我們用手沖咖啡陪你醒來；<br>
+            夜晚，換成一杯微醺的酒，陪你慢慢把一天放下。<br>
+            這裡是一個不急著離開的空間。
+          </p>
+
+          <div class="strip">
+            <div class="strip-item"><span class="dot"></span><span>手沖與義式並行，豆單每季更新</span></div>
+            <div class="strip-item"><span class="dot"></span><span>小食與餐點，搭咖啡也搭酒</span></div>
+            <div class="strip-item"><span class="dot"></span><span>夜晚經典調酒 + 店內特調</span></div>
+          </div>
+        </div>
+
+        <div class="split-image">
+          <img src="images/about.jpg" alt="店內環境">
+        </div>
+      </div>
+    </section>
+
+    <!-- 三張卡片 -->
+    <section class="section section-dark">
+      <div class="section-head">
+        <h2>今天想怎麼喝？怎麼吃？</h2>
+        <p>白天的香氣、晚餐的小食、夜晚的微醺，一次滿足。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <img src="images/coffee.jpg" alt="咖啡">
+          <div class="card-body">
+            <span class="pill pill-day">DAY</span>
+            <h3>手沖咖啡 & 單品豆</h3>
+            <p>嚴選產區豆，從花果調到堅果調，各有故事。</p>
+            <a class="link" href="coffee.html">看咖啡菜單 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/food.jpg" alt="餐點">
+          <div class="card-body">
+            <span class="pill pill-dinner">DINNER</span>
+            <h3>Brunch & 小食</h3>
+            <p>簡單卻不隨便的料理，陪伴每一杯飲品。</p>
+            <a class="link" href="food.html">看餐點 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/cocktail.jpg" alt="調酒">
+          <div class="card-body">
+            <span class="pill pill-night">NIGHT</span>
+            <h3>經典調酒 & 特調</h3>
+            <p>用剛剛好的濃度，陪你進入夜晚。</p>
+            <a class="link" href="bar.html">看調酒 →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="cta">
+        <div class="cta-text">
+          <h2>今晚，留一個位子給自己</h2>
+          <p>不管是約會、朋友小聚，或只是想安靜坐著，我們都準備好了。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="reservation.html">線上訂位</a>
+          <a class="btn btn-outline" href="contact.html">聯絡我們</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© 蔡秉諺咖啡餐酒館</div>
+      <div>營業時間：10:00–00:00（週一公休）</div>
+    </footer>
+
+  </main>
+</div>
+
+</body>
+</html>

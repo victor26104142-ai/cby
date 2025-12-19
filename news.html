@@ -1,0 +1,140 @@
+<!-- =========================
+  news.html（最新消息）完整
+========================= -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蔡秉諺咖啡餐酒館｜最新消息</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <a class="side-brand" href="index.html">
+        <span class="side-mark">CBY</span>
+        <span class="side-name">蔡秉諺咖啡餐酒館</span>
+      </a>
+
+      <input type="checkbox" id="side-check" hidden>
+      <label for="side-check" class="side-toggle">☰ 選單</label>
+    </div>
+
+    <ul class="side-menu">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="about.html">關於我們</a></li>
+      <li><a href="coffee.html">咖啡</a></li>
+      <li><a href="food.html">餐點</a></li>
+      <li><a href="bar.html">餐酒 / 調酒</a></li>
+      <li><a href="event.html">活動</a></li>
+      <li><a href="gallery.html">環境</a></li>
+      <li><a href="reservation.html">線上訂位</a></li>
+      <li><a href="news.html" class="active">最新消息</a></li>
+      <li><a href="contact.html">聯絡我們</a></li>
+    </ul>
+
+    <div class="side-footer">
+      <div class="side-info">
+        <div class="side-info-k">營業時間</div>
+        <div class="side-info-v">10:00–00:00（週一公休）</div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-kicker">NEWS</div>
+          <h1 class="hero-title">最新消息</h1>
+          <p class="hero-sub">
+            新豆單、新活動、限定特調，都會放在這裡。<br>
+            想跟上最新？記得常來看。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="reservation.html">立即訂位</a>
+            <a class="btn btn-outline" href="event.html">看活動</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/cocktail.jpg" alt="最新消息封面">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="section-head">
+        <h2>公告</h2>
+        <p>以下為示範內容，你可以自由替換日期與文字。</p>
+      </div>
+
+      <div class="news-list">
+
+        <article class="news-card">
+          <div class="news-date">2025/12/18</div>
+          <h3>冬季單品豆上架（花果調／堅果可可調）</h3>
+          <p>手沖豆單更新，想清爽或想厚實都可以跟我們說，我們會幫你挑最適合的那杯。</p>
+          <a class="link" href="coffee.html">去咖啡頁 →</a>
+        </article>
+
+        <article class="news-card">
+          <div class="news-date">2025/12/10</div>
+          <h3>限定特調週：一週三杯新味道</h3>
+          <p>依當週食材與靈感推出限定特調，喝完就下架，售完為止。</p>
+          <a class="link" href="bar.html">去調酒頁 →</a>
+        </article>
+
+        <article class="news-card">
+          <div class="news-date">2025/12/01</div>
+          <h3>活動場次開放預約</h3>
+          <p>主題夜、小型聚會、手沖分享會等場次名額有限，建議先完成訂位並備註活動名稱。</p>
+          <a class="link" href="event.html">去活動頁 →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© 蔡秉諺咖啡餐酒館</div>
+      <div>營業時間：10:00–00:00（週一公休）</div>
+    </footer>
+
+  </main>
+</div>
+
+<style>
+  .news-list{
+    display: grid;
+    gap: 14px;
+  }
+  .news-card{
+    border: 1px solid rgba(255,255,255,0.10);
+    background: rgba(0,0,0,0.18);
+    border-radius: 22px;
+    padding: 16px;
+  }
+  .news-date{
+    font-weight: 900;
+    letter-spacing: 1px;
+    font-size: .9rem;
+    color: rgba(212,178,122,0.92);
+    margin-bottom: 8px;
+  }
+  .news-card h3{
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+  }
+  .news-card p{
+    color: rgba(255,255,255,0.70);
+    margin-bottom: 10px;
+  }
+</style>
+
+</body>
+</html>

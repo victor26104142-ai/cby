@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蔡秉諺咖啡餐酒館｜咖啡</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- ============ Sidebar ============ -->
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <a class="side-brand" href="index.html">
+        <span class="side-mark">CBY</span>
+        <span class="side-name">蔡秉諺咖啡餐酒館</span>
+      </a>
+
+      <input type="checkbox" id="side-check" hidden>
+      <label for="side-check" class="side-toggle">☰ 選單</label>
+    </div>
+
+    <ul class="side-menu">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="about.html">關於我們</a></li>
+      <li><a href="coffee.html" class="active">咖啡</a></li>
+      <li><a href="food.html">餐點</a></li>
+      <li><a href="bar.html">餐酒 / 調酒</a></li>
+      <li><a href="event.html">活動</a></li>
+      <li><a href="gallery.html">環境</a></li>
+      <li><a href="reservation.html">線上訂位</a></li>
+      <li><a href="news.html">最新消息</a></li>
+      <li><a href="contact.html">聯絡我們</a></li>
+    </ul>
+
+    <div class="side-footer">
+      <div class="side-info">
+        <div class="side-info-k">營業時間</div>
+        <div class="side-info-v">10:00–00:00（週一公休）</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ Main ============ -->
+  <main class="main">
+
+    <!-- 頁面 Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-kicker">COFFEE</div>
+          <h1 class="hero-title">咖啡</h1>
+          <p class="hero-sub">
+            從手沖到義式，從花果到堅果。<br>
+            我們想用一杯咖啡，讓你今天慢一點。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="reservation.html">先訂位</a>
+            <a class="btn btn-outline" href="contact.html">詢問豆單</a>
+          </div>
+
+          <div class="hero-mini">
+            <div class="mini-item">
+              <div class="mini-k">推薦</div>
+              <div class="mini-v">手沖單品 / 招牌拿鐵</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">風味</div>
+              <div class="mini-v">花果 · 柑橘 · 堅果 · 可可</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/coffee.jpg" alt="咖啡照片">
+        </div>
+      </div>
+    </section>
+
+    <!-- 手沖 -->
+    <section class="section">
+      <div class="split">
+        <div class="split-text">
+          <h2>手沖單品（Pour Over）</h2>
+          <p>
+            我們依照豆子風味與你的喜好，調整研磨、注水與萃取節奏。<br>
+            你可以告訴我們想要：清爽、花香、果酸明亮，或是更厚實的口感。
+          </p>
+
+          <div class="strip">
+            <div class="strip-item"><span class="dot"></span><span>可選：偏酸 / 平衡 / 偏厚</span></div>
+            <div class="strip-item"><span class="dot"></span><span>可選：熱 / 冰</span></div>
+            <div class="strip-item"><span class="dot"></span><span>豆單：依季節更新</span></div>
+          </div>
+        </div>
+
+        <div class="split-image">
+          <img src="images/about.jpg" alt="手沖與吧台">
+        </div>
+      </div>
+    </section>
+
+    <!-- 義式 -->
+    <section class="section section-dark">
+      <div class="section-head">
+        <h2>義式咖啡（Espresso Bar）</h2>
+        <p>乾淨、平衡、好搭配餐點的小食與甜點。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <img src="images/americano.jpg" alt="Espresso">
+          <div class="card-body">
+            <h3>濃縮 / 美式</h3>
+            <p>乾淨明亮的萃取，適合想要俐落咖啡感的你。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/latte.jpg" alt="Latte">
+          <div class="card-body">
+            <h3>拿鐵 / 燕麥拿鐵</h3>
+            <p>奶香與咖啡融合，口感柔順、適合久坐聊天。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/mocha.jpg" alt="Signature">
+          <div class="card-body">
+            <h3>店內招牌</h3>
+            <p>帶一點小巧思的比例與風味，喝起來會記得。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 菜單小表（不影響你原本CSS） -->
+    <section class="section">
+      <div class="section-head">
+        <h2>今日咖啡建議</h2>
+        <p>想快速選？照下面這樣點最不踩雷。</p>
+      </div>
+
+      <div class="menu-box">
+        <div class="menu-row">
+          <div class="menu-item">
+            <div class="menu-title">想清爽</div>
+            <div class="menu-desc">手沖｜花香、柑橘調</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-title">想厚實</div>
+            <div class="menu-desc">手沖｜堅果、可可調</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-title">想順口</div>
+            <div class="menu-desc">拿鐵 / 燕麥拿鐵</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© 蔡秉諺咖啡餐酒館</div>
+      <div>營業時間：10:00–00:00（週一公休）</div>
+    </footer>
+
+  </main>
+</div>
+
+<!-- ✅ 只給 coffee.html 用的小補丁（不會影響其他頁） -->
+<style>
+  .menu-box{
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.03);
+    border-radius: 22px;
+    padding: 18px;
+  }
+  .menu-row{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .menu-item{
+    border: 1px solid rgba(255,255,255,0.10);
+    background: rgba(0,0,0,0.18);
+    border-radius: 18px;
+    padding: 14px;
+  }
+  .menu-title{
+    font-weight: 900;
+    margin-bottom: 6px;
+  }
+  .menu-desc{
+    color: rgba(255,255,255,0.70);
+    font-size: 0.95rem;
+  }
+  @media (max-width: 980px){
+    .menu-row{ grid-template-columns: 1fr; }
+  }
+</style>
+
+</body>
+</html>

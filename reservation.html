@@ -1,0 +1,201 @@
+<!-- =========================
+  reservation.html（線上訂位）完整
+========================= -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蔡秉諺咖啡餐酒館｜線上訂位</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <a class="side-brand" href="index.html">
+        <span class="side-mark">CBY</span>
+        <span class="side-name">蔡秉諺咖啡餐酒館</span>
+      </a>
+
+      <input type="checkbox" id="side-check" hidden>
+      <label for="side-check" class="side-toggle">☰ 選單</label>
+    </div>
+
+    <ul class="side-menu">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="about.html">關於我們</a></li>
+      <li><a href="coffee.html">咖啡</a></li>
+      <li><a href="food.html">餐點</a></li>
+      <li><a href="bar.html">餐酒 / 調酒</a></li>
+      <li><a href="event.html">活動</a></li>
+      <li><a href="gallery.html">環境</a></li>
+      <li><a href="reservation.html" class="active">線上訂位</a></li>
+      <li><a href="news.html">最新消息</a></li>
+      <li><a href="contact.html">聯絡我們</a></li>
+    </ul>
+
+    <div class="side-footer">
+      <div class="side-info">
+        <div class="side-info-k">營業時間</div>
+        <div class="side-info-v">10:00–00:00（週一公休）</div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-kicker">RESERVATION</div>
+          <h1 class="hero-title">線上訂位</h1>
+          <p class="hero-sub">
+            建議先訂位，避免撲空。<br>
+            若有活動場次，請在備註填寫活動名稱。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-outline" href="contact.html">有問題先問</a>
+          </div>
+
+          <div class="hero-mini">
+            <div class="mini-item">
+              <div class="mini-k">提醒</div>
+              <div class="mini-v">名額有限，請準時到店</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">取消</div>
+              <div class="mini-v">請提前通知</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/food.jpg" alt="訂位封面">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="section-head">
+        <h2>訂位表單</h2>
+        <p>此為示意表單（無後端也合理）。你也可以改成連結 Google 表單。</p>
+      </div>
+
+      <form class="reserve-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="r-name">姓名</label>
+            <input id="r-name" type="text" placeholder="請輸入姓名">
+          </div>
+
+          <div class="form-group">
+            <label for="r-phone">電話</label>
+            <input id="r-phone" type="tel" placeholder="09xx-xxx-xxx">
+          </div>
+
+          <div class="form-group">
+            <label for="r-date">日期</label>
+            <input id="r-date" type="date">
+          </div>
+
+          <div class="form-group">
+            <label for="r-time">時間</label>
+            <input id="r-time" type="time">
+          </div>
+
+          <div class="form-group">
+            <label for="r-people">人數</label>
+            <select id="r-people">
+              <option>1 位</option><option>2 位</option><option>3 位</option><option>4 位</option>
+              <option>5 位</option><option>6 位</option><option>7 位</option><option>8 位</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="r-purpose">用途</label>
+            <select id="r-purpose">
+              <option>一般訂位</option>
+              <option>活動場次</option>
+              <option>生日 / 紀念日</option>
+              <option>包場洽詢</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="r-note">備註</label>
+            <textarea id="r-note" rows="5" placeholder="例如：活動名稱、是否需要兒童椅、過敏食材等"></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">送出訂位</button>
+          <span class="form-note">※ 示意：送出後可改成導向感謝頁</span>
+        </div>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div>© 蔡秉諺咖啡餐酒館</div>
+      <div>營業時間：10:00–00:00（週一公休）</div>
+    </footer>
+
+  </main>
+</div>
+
+<style>
+  .reserve-form{
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.03);
+    border-radius: 22px;
+    padding: 22px;
+  }
+  .form-grid{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 16px;
+  }
+  .form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .form-group.full{ grid-column: 1 / -1; }
+  .form-group label{
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.75);
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea{
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.18);
+    background: rgba(0,0,0,0.25);
+    color: #fff;
+    font-size: 0.95rem;
+  }
+  .form-group input::placeholder,
+  .form-group textarea::placeholder{
+    color: rgba(255,255,255,0.45);
+  }
+  .form-actions{
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .form-note{
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.55);
+  }
+  @media (max-width: 900px){
+    .form-grid{ grid-template-columns: 1fr; }
+  }
+</style>
+
+</body>
+</html>
